@@ -1,0 +1,1 @@
+Rules pertaining to JavaScript usage.
