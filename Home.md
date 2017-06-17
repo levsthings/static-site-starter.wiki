@@ -1,4 +1,4 @@
-This Wiki contains guides and resources for our internal collaborators who will be using this starter to develop static sites for monoLambda.
+This wiki contains guides and resources for our internal collaborators who will be using this starter to develop static sites for monoLambda.
 
 Contents:
 
