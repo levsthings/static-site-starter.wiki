@@ -1,7 +1,6 @@
-Information about the repository.
+This Wiki contains guides and resources for our internal collaborators who will be using this starter to develop static sites for monoLambda.
 
-
-Contents of this wiki:
+Contents:
 
 1. **Webpack Development:** Information on how to develop sites with this repository.
 2. **HTML & Templates:** Information on how to use templating system.
